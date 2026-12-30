@@ -1,0 +1,6 @@
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { ArrowLeft, Lightbulb } from 'lucide-react';
+import { Benefits, HowSteps } from '@/components/study/layout';
+import { metadata } from '@/lib/study';
+export const Route=createFileRoute('/how-it-works')({head:()=>metadata('كيف يعمل ذاكرلي','ابدأ بمادتك، راجع ملخصاً واضحاً، ثم اختبر فهمك. تعرف على خطوات المذاكرة وحدود الملفات.'),component:HowPage});
+function HowPage(){return <main className="container info-page"><HowSteps full/><Benefits/><div className="info-card"><Lightbulb size={28}/><h2>ماذا يحدث بعد الاختبار؟</h2><p>كل سؤال له وزن متساوٍ، وتظهر نتيجتك من 100 مع الإجابات الصحيحة والتوضيح. إذا حصلت على 50 أو أكثر، اجتزت الاختبار. إذا كانت النتيجة أقل من 50، راجع الملخص أولاً ثم اضغط «أكملت الملخص» لمحاولة جديدة.</p><h3>جهّز مادتك قبل البدء</h3><p>ملف واحد بصيغة PDF أو DOCX أو PPTX أو TXT، أو حتى 6 صور بصيغة JPG أو PNG أو WEBP. الحد الإجمالي 10 ميجابايت، وحتى 25 صفحة PDF أو شريحة. للنصوص حد 60 ألف حرف. اختر صوراً واضحة ورتّبها قبل الرفع.</p><h3>المذاكرة من عنوان فقط</h3><p>اكتب عنواناً محدداً بين 3 و200 حرف. الملخص الناتج مبني على المعرفة العامة، وقد يختلف عن منهجك، لذلك قارنه بكتابك الدراسي.</p><Link to="/" className="button">ابدأ الآن<ArrowLeft size={18}/></Link></div></main>;}
